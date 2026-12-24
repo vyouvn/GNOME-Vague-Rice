@@ -1,6 +1,8 @@
 # GNOME-Vague-Rice
 My personal GNOME rice and its configuration files.
 
+![Alt text](GNOME.png)
+
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Operating System  | Fedora Linux 45  |
